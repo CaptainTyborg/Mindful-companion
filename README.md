@@ -1,0 +1,2 @@
+# Mindful-companion
+Final project
